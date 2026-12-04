@@ -13,3 +13,4 @@ ignore = ["SIM905"]  # name lists read better as text
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
