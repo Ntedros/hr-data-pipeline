@@ -1,0 +1,337 @@
+Req,Candidate Email,Interviewer,Type,Date,Duration,Status,Score (1-4),Recommendation
+REQ-2026-001,aiden.fitzgerald652@outlook.com,Arjun Mehta,In person,2026-09-16 13:08,45,Completed,4,Strong Yes
+REQ-2026-001,owen.iyer523@shaw.ca,Paul Fehr,In person,2026-09-22 14:30,60,Completed,3,Yes
+REQ-2026-001,chloe.zielinski303@hotmail.com,Lori Desrosiers,Video,09/19/2026,90,Completed,4,Strong Yes
+REQ-2026-001,yusuf.mensah@hotmail.com,Lori Desrosiers,In person,2026-10-03 19:02,45,Completed,1,Strong No
+REQ-2026-001,yusuf.mensah@hotmail.com,Grace Okonkwo,Panel,2026-10-10 17:02,45,Completed,4,Strong Yes
+REQ-2026-001,owen.iyer523@shaw.ca,Lori Desrosiers,Panel,22-Sep-2026,60,Completed,2,No
+REQ-2026-001,marcus.villeneuve478@shaw.ca,Grace Okonkwo,Phone,2026-09-17 09:18,30,Completed,3,Yes
+REQ-2026-001,marcus.villeneuve478@shaw.ca,Tess Morin,Phone,2026-09-23 11:18,45,Completed,3,Yes
+REQ-2026-001,chloe.iyer783@gmail.com,Paul Fehr,In person,2026-10-13 22:15,45,Completed,4,Strong Yes
+REQ-2026-001,lena.flett673@yahoo.ca,Paul Fehr,Phone,2026-10-14 12:48,45,Completed,4,Strong Yes
+REQ-2026-002,victor.cook544@hotmail.com,Tess Morin,In person,2026-11-21 16:34,60,Completed,2,No
+REQ-2026-002,dawit.chen@outlook.com,Paul Fehr,Phone,07/11/2026 12:56,30,Completed,2,No
+REQ-2026-002,mekdes.bouchard@outlook.com,Grace Okonkwo,In person,16-Oct-2026,60,Completed,2,No
+REQ-2026-002,yusuf.mensah@hotmail.com,Paul Fehr,In person,2026-11-11 22:37,60,Completed,1,Strong No
+REQ-2026-002,yusuf.mensah@hotmail.com,Grace Okonkwo,Panel,15-Nov-2026,60,Completed,3,Yes
+REQ-2026-002,noah.eze@hotmail.com,Arjun Mehta,Video,2026-11-05 17:20,45,Completed,2,No
+REQ-2026-002,helen.wong413@outlook.com,Arjun Mehta,Phone,2026-10-21 16:31,30,Completed,1,Strong No
+REQ-2026-002,helen.wong413@outlook.com,Lori Desrosiers,Video,2026-10-24 16:31,45,Completed,2,No
+REQ-2026-002,paolo.villeneuve997@hotmail.com,Lori Desrosiers,Phone,2026-11-08 20:19,30,Completed,2,No
+REQ-2026-002,rosa.cook265@hotmail.com,Lori Desrosiers,In person,2026-11-23 23:36,45,Completed,4,Strong Yes
+REQ-2026-002,sami.whitehorse571@gmail.com,Grace Okonkwo,Panel,2026-10-16 11:56,90,Completed,3,Yes
+REQ-2026-002,sami.whitehorse571@gmail.com,Paul Fehr,Panel,10/20/2026,45,Completed,3,Yes
+REQ-2026-002,marcus.vasquez112@outlook.com,Paul Fehr,Panel,2026-11-25 23:53,60,Completed,2,No
+REQ-2026-002,zara.mckay68@hotmail.com,Tess Morin,Panel,2026-11-04 17:53,60,Completed,3,Yes
+REQ-2026-002,zara.mckay68@hotmail.com,Grace Okonkwo,Phone,2026-11-09 19:53,90,Completed,2,No
+REQ-2026-003,fatima.kaur740@hotmail.com,Kent Malcolm,In person,2026-03-06 17:54,45,Completed,4,Strong Yes
+REQ-2026-003,bethany.monias@yahoo.ca,Paul Fehr,Panel,2026-03-18 00:01,45,Completed,2,No
+REQ-2026-003,valentina.umeh565@outlook.com,Kent Malcolm,Phone,03/12/2026,60,Completed,3,Yes
+REQ-2026-003,valentina.umeh565@outlook.com,Tess Morin,Phone,2026-03-14 10:13,60,Completed,2,No
+REQ-2026-003,elena.beardy792@icloud.com,Tess Morin,Phone,2026/02/19,45,Completed,4,Strong Yes
+REQ-2026-003,chidi.zielinski@icloud.com,Grace Okonkwo,In person,2026-02-25 22:48,45,Completed,3,Yes
+REQ-2026-003,simran.wong@yahoo.ca,Grace Okonkwo,Phone,21-Feb-2026,30,Completed,1,Strong No
+REQ-2026-004,kofi.ibrahim393@hotmail.com,Kent Malcolm,Phone,"April 07, 2026",30,Completed,4,Strong Yes
+REQ-2026-004,kofi.ibrahim393@hotmail.com,Arjun Mehta,In person,2026-04-14 18:19,90,Completed,2,No
+REQ-2026-004,hamid.usman857@outlook.com,Grace Okonkwo,Video,2026-03-05 19:20,45,Completed,3,Yes
+REQ-2026-004,hamid.usman857@outlook.com,Paul Fehr,Video,2026-03-09 17:20,45,Completed,1,Strong No
+REQ-2026-004,amara.wong@outlook.com,Grace Okonkwo,Panel,2026-03-18 13:07,30,Completed,1,Strong No
+REQ-2026-004,fatima.haile549@outlook.com,Kent Malcolm,Panel,2026-03-30 22:12,30,Completed,3,Yes
+REQ-2026-004,sofia.johnson360@hotmail.com,Grace Okonkwo,Video,2026/03/29,60,Completed,3,Yes
+REQ-2026-004,chloe.delorme387@icloud.com,Grace Okonkwo,Phone,"March 27, 2026",45,Completed,1,Strong No
+REQ-2026-004,jamal.patel@hotmail.com,Grace Okonkwo,Video,2026-03-02 13:59,90,Completed,2,No
+REQ-2026-004,brendan.campbell747@yahoo.ca,Paul Fehr,Video,2026-04-06 13:57,45,Completed,4,Strong Yes
+REQ-2026-004,brendan.campbell747@yahoo.ca,Tess Morin,Phone,2026-04-12 11:57,30,Completed,3,Yes
+REQ-2026-004,carlos.singh@gmail.com,Kent Malcolm,Phone,2026-04-09 17:48,90,Completed,4,Strong Yes
+REQ-2026-004,rosa.mckay@hotmail.com,Grace Okonkwo,In person,2026-03-25 20:56,90,Completed,2,No
+REQ-2026-004,xavier.ibrahim78@shaw.ca,Tess Morin,Panel,2026-04-09 00:23,45,Completed,1,Strong No
+REQ-2026-004,dakota.chen@outlook.com,Kent Malcolm,Video,2026-02-25 11:44,45,Completed,3,Yes
+REQ-2026-004,omar.delorme301@shaw.ca,Kent Malcolm,Phone,2026-03-13 10:12,45,Completed,2,No
+REQ-2026-005,isabel.fitzgerald902@yahoo.ca,Paul Fehr,In person,2026-09-26 11:29,90,Completed,1,Strong No
+REQ-2026-005,hana.okafor@shaw.ca,Arjun Mehta,Panel,2026-08-23 16:17,45,Completed,3,Yes
+REQ-2026-005,elena.gill67@icloud.com,Grace Okonkwo,Video,2026-09-15 17:29,45,Completed,2,No
+REQ-2026-005,ibrahim.kowalski415@icloud.com,Paul Fehr,Video,2026-08-21 14:27,60,Completed,3,Yes
+REQ-2026-005,bianca.harper@outlook.com,Kent Malcolm,In person,2026-08-31 19:23,45,Completed,3,Yes
+REQ-2026-005,gwen.cook@shaw.ca,Tess Morin,In person,2026-09-06 01:35,45,Completed,2,No
+REQ-2026-005,nadia.ellis808@outlook.com,Grace Okonkwo,Phone,2026-08-23 01:49,30,Completed,3,Yes
+REQ-2026-005,nadia.ellis808@outlook.com,Tess Morin,Video,2026-08-26 02:49,45,Completed,1,Strong No
+REQ-2026-005,chloe.bergeron654@outlook.com,Grace Okonkwo,Video,2026-09-04 00:16,90,Completed,3,Yes
+REQ-2026-005,bethany.kaur587@outlook.com,Tess Morin,Phone,2026-09-01 10:59,45,Completed,3,Yes
+REQ-2026-006,simran.harper69@icloud.com,Tess Morin,Panel,2026-08-25 13:55,60,Completed,3,Yes
+REQ-2026-006,simran.harper69@icloud.com,Tess Morin,In person,2026-09-02 11:55,45,Completed,3,Yes
+REQ-2026-006,sami.lavallee@yahoo.ca,Arjun Mehta,Panel,2026-08-27 17:41,45,Completed,3,Yes
+REQ-2026-006,ivan.kowalski338@outlook.com,Tess Morin,Phone,2026-08-10 09:12,45,Completed,3,Yes
+REQ-2026-006,ivan.kowalski338@outlook.com,Grace Okonkwo,Panel,2026-08-16 12:12,45,Completed,4,Strong Yes
+REQ-2026-006,maya.usman418@icloud.com,Grace Okonkwo,Video,2026-08-23 16:02,60,Completed,3,Yes
+REQ-2026-006,maya.usman418@icloud.com,Paul Fehr,Panel,2026-08-31 13:02,45,Completed,3,Yes
+REQ-2026-006,joy.pereira413@icloud.com,Grace Okonkwo,Phone,2026-08-27 14:48,45,Completed,2,No
+REQ-2026-006,joy.pereira413@icloud.com,Tess Morin,Video,2026-09-01 18:48,60,Completed,2,No
+REQ-2026-006,jasmine.beardy295@shaw.ca,Tess Morin,In person,2026-07-25 11:50,45,Completed,4,Strong Yes
+REQ-2026-006,jasmine.beardy295@shaw.ca,Tess Morin,Phone,2026-08-02 11:50,45,Completed,3,Yes
+REQ-2026-006,tariq.pereira@yahoo.ca,Arjun Mehta,In person,2026-08-11 01:19,45,Completed,3,Yes
+REQ-2026-006,fatima.hassan109@shaw.ca,Arjun Mehta,Phone,2026-08-11 01:08,60,Completed,4,Strong Yes
+REQ-2026-006,fatima.hassan109@shaw.ca,Grace Okonkwo,Video,2026-08-15 23:08,60,Completed,4,Strong Yes
+REQ-2026-006,gwen.iyer@shaw.ca,Grace Okonkwo,Video,2026-08-10 15:50,45,Completed,3,Yes
+REQ-2026-006,gwen.iyer@shaw.ca,Lori Desrosiers,Panel,2026-08-12 15:50,60,Completed,3,Yes
+REQ-2026-006,pita.kowalski256@yahoo.ca,Arjun Mehta,In person,2026-08-03 09:24,45,Completed,3,Yes
+REQ-2026-006,pita.kowalski256@yahoo.ca,Tess Morin,In person,2026-08-08 09:24,30,Completed,2,No
+REQ-2026-007,ibrahim.harper539@shaw.ca,Arjun Mehta,In person,"April 04, 2026",60,Completed,4,Strong Yes
+REQ-2026-007,sofia.singh571@outlook.com,Paul Fehr,Phone,2026-03-19 16:22,45,Completed,2,No
+REQ-2026-007,xavier.haile410@icloud.com,Tess Morin,Video,2026-03-26 18:55,60,Completed,2,No
+REQ-2026-007,elena.bouchard45@icloud.com,Lori Desrosiers,Phone,2026-03-21 12:35,90,Completed,4,Strong Yes
+REQ-2026-007,hiroshi.fontaine589@icloud.com,Paul Fehr,Video,2026-04-13 16:31,45,Completed,4,Strong Yes
+REQ-2026-007,gurpreet.singh479@yahoo.ca,Arjun Mehta,In person,2026-04-16 16:16,45,Completed,3,Yes
+REQ-2026-007,elena.mckay@yahoo.ca,Paul Fehr,In person,2026-03-12 22:44,45,Completed,4,Strong Yes
+REQ-2026-007,olivia.bergeron867@shaw.ca,Lori Desrosiers,Panel,2026-04-16 16:37,45,Completed,2,No
+REQ-2026-007,kiran.eze984@shaw.ca,Lori Desrosiers,Video,03/26/2026,30,Completed,3,Yes
+REQ-2026-007,paolo.johnson536@gmail.com,Lori Desrosiers,Phone,2026-03-24 14:52,45,Completed,2,No
+REQ-2026-007,paolo.johnson536@gmail.com,Tess Morin,Panel,2026-03-29 16:52,90,Completed,2,No
+REQ-2026-007,aiden.tremblay@shaw.ca,Tess Morin,Phone,2026-03-20 23:15,30,Completed,3,Yes
+REQ-2026-007,nadia.tremblay@icloud.com,Arjun Mehta,Panel,2026-04-05 01:09,45,Completed,1,Strong No
+REQ-2026-007,chloe.ghebre999@icloud.com,Arjun Mehta,Video,2026-04-01 17:51,30,Completed,2,No
+REQ-2026-007,marcus.bergeron803@icloud.com,Paul Fehr,In person,2026/03/20,30,Completed,4,Strong Yes
+REQ-2026-007,marcus.bergeron803@icloud.com,Tess Morin,In person,2026-03-26 16:51,45,Completed,2,No
+REQ-2026-007,joy.hassan@hotmail.com,Arjun Mehta,In person,2026-03-22 12:24,30,Completed,3,Yes
+REQ-2026-007,deepa.zhou543@hotmail.com,Paul Fehr,In person,2026-04-03 17:03,90,Completed,3,Yes
+REQ-2026-007,sami.bouchard49@shaw.ca,Grace Okonkwo,Video,2026-03-31 00:07,60,Completed,3,Yes
+REQ-2026-007,kateri.wong843@outlook.com,Grace Okonkwo,In person,2026-04-23 09:47,90,Completed,3,Yes
+REQ-2026-007,farah.nguyen@yahoo.ca,Arjun Mehta,Panel,2026-04-13 14:39,90,Completed,4,Strong Yes
+REQ-2026-008,brendan.fontaine@shaw.ca,Arjun Mehta,Panel,2026-06-06 20:14,45,Completed,2,No
+REQ-2026-008,kiran.iyer440@icloud.com,Arjun Mehta,Phone,2026-07-08 00:45,45,Completed,3,Yes
+REQ-2026-008,kiran.iyer440@icloud.com,Tess Morin,Phone,2026-07-14 00:45,60,Completed,1,Strong No
+REQ-2026-009,ursula.umeh@outlook.com,Arjun Mehta,Phone,2026-07-03 23:48,30,Completed,3,Yes
+REQ-2026-009,ursula.umeh@outlook.com,Grace Okonkwo,In person,2026-07-09 01:48,30,Completed,2,No
+REQ-2026-009,wren.cook@outlook.com,Grace Okonkwo,Video,07/13/2026,30,Completed,2,No
+REQ-2026-010,sofia.vasquez@gmail.com,Paul Fehr,Panel,2026-10-18 20:09,45,Completed,2,No
+REQ-2026-010,aaliyah.mercredi764@hotmail.com,Grace Okonkwo,In person,2026-10-23 17:00,60,Completed,3,Yes
+REQ-2026-010,aaliyah.mercredi764@hotmail.com,Grace Okonkwo,Phone,2026-10-29 18:00,90,Completed,1,Strong No
+REQ-2026-010,bianca.singh237@icloud.com,Tess Morin,Phone,"October 24, 2026",60,Completed,3,Yes
+REQ-2026-010,rahel.desjardins657@gmail.com,Grace Okonkwo,Phone,2026-10-26 19:56,30,Completed,1,Strong No
+REQ-2026-010,rahel.desjardins657@gmail.com,Tess Morin,In person,2026-11-01 21:56,90,Completed,3,Yes
+REQ-2026-010,ethan.usman438@yahoo.ca,Paul Fehr,Phone,2026-10-22 16:16,60,Completed,2,No
+REQ-2026-010,ivan.sandhu@icloud.com,Tess Morin,Video,2026-10-06 18:48,45,Completed,2,No
+REQ-2026-010,chidi.mckay119@gmail.com,Paul Fehr,In person,2026-10-24 15:54,45,Completed,2,No
+REQ-2026-011,aiden.usman@hotmail.com,Arjun Mehta,Panel,2026-04-16 20:59,45,Completed,4,Strong Yes
+REQ-2026-011,simran.sandhu511@icloud.com,Renee Bouchard,Panel,2026-04-19 10:50,45,Completed,2,No
+REQ-2026-011,simran.sandhu511@icloud.com,Arjun Mehta,Video,2026-04-26 10:50,90,Completed,3,Yes
+REQ-2026-011,mekdes.fontaine947@yahoo.ca,Paul Fehr,Panel,2026-05-16 18:02,60,Completed,1,Strong No
+REQ-2026-011,mekdes.fontaine947@yahoo.ca,Paul Fehr,In person,"May 22, 2026",60,Completed,2,No
+REQ-2026-011,ibrahim.eze145@yahoo.ca,Renee Bouchard,In person,2026-04-12 19:41,45,Completed,1,Strong No
+REQ-2026-011,jasmine.campbell357@yahoo.ca,Arjun Mehta,Video,2026-04-17 02:12,45,Completed,3,Yes
+REQ-2026-011,jasmine.campbell357@yahoo.ca,Tess Morin,In person,2026-04-22 01:12,45,Completed,3,Yes
+REQ-2026-011,ben.zielinski@icloud.com,Paul Fehr,In person,2026-04-16 19:43,45,Completed,3,Yes
+REQ-2026-011,farah.delorme900@hotmail.com,Renee Bouchard,Panel,2026-04-18 02:23,60,Completed,2,No
+REQ-2026-011,farah.delorme900@hotmail.com,Grace Okonkwo,Panel,2026-04-22 00:23,30,Completed,1,Strong No
+REQ-2026-011,ivan.zhou74@outlook.com,Grace Okonkwo,In person,2026-04-26 22:46,45,Completed,3,Yes
+REQ-2026-011,ivan.zhou74@outlook.com,Tess Morin,Phone,2026-05-01 21:46,30,Completed,3,Yes
+REQ-2026-011,gurpreet.lambert247@outlook.com,Paul Fehr,In person,2026-05-01 15:38,45,Completed,2,No
+REQ-2026-011,rania.abebe558@outlook.com,Grace Okonkwo,Panel,2026-05-23 16:17,90,Completed,3,Yes
+REQ-2026-011,emeka.kowalski@shaw.ca,Paul Fehr,Phone,2026-04-29 08:42,60,Completed,3,Yes
+REQ-2026-011,fatima.vasquez@outlook.com,Arjun Mehta,Panel,2026-05-24 15:01,90,Completed,3,Yes
+REQ-2026-011,jonah.fitzgerald749@gmail.com,Renee Bouchard,In person,"May 22, 2026",45,Completed,3,Yes
+REQ-2026-011,lucia.kaur@outlook.com,Arjun Mehta,Panel,2026-05-23 23:52,45,Completed,3,Yes
+REQ-2026-011,jasmine.haile@shaw.ca,Tess Morin,In person,2026-05-18 14:34,90,Completed,3,Yes
+REQ-2026-011,jasmine.haile@shaw.ca,Renee Bouchard,Video,2026-05-26 12:34,90,Completed,2,No
+REQ-2026-011,joy.zhou326@shaw.ca,Paul Fehr,Video,2026-05-13 14:48,45,Completed,3,Yes
+REQ-2026-011,joy.zhou326@shaw.ca,Renee Bouchard,Panel,18-May-2026,90,Completed,2,No
+REQ-2026-012,deepa.bouchard185@icloud.com,Tess Morin,In person,2026-08-29 15:02,30,Completed,2,No
+REQ-2026-012,zeke.tesfaye@outlook.com,Grace Okonkwo,In person,2026-09-11 15:50,60,Completed,2,No
+REQ-2026-012,jonah.monias@yahoo.ca,Arjun Mehta,Video,2026-08-21 17:54,60,Completed,3,Yes
+REQ-2026-012,jonah.monias@yahoo.ca,Paul Fehr,Video,2026/08/25,45,Completed,3,Yes
+REQ-2026-012,rahel.beardy@icloud.com,Tess Morin,Panel,2026/09/15,30,Completed,3,Yes
+REQ-2026-012,ben.tremblay102@gmail.com,Grace Okonkwo,Video,2026-08-30 18:22,90,Completed,2,No
+REQ-2026-012,ben.tremblay102@gmail.com,Tess Morin,In person,04-Sep-2026,90,Completed,1,Strong No
+REQ-2026-012,nadia.whitehorse@icloud.com,Arjun Mehta,Phone,2026-08-05 21:47,90,Completed,3,Yes
+REQ-2026-012,nadia.whitehorse@icloud.com,Arjun Mehta,Panel,2026-08-09 19:47,45,Completed,3,Yes
+REQ-2026-012,pita.nwosu879@gmail.com,Paul Fehr,Video,2026-08-30 01:02,45,Completed,3,Yes
+REQ-2026-012,kofi.ellis388@outlook.com,Grace Okonkwo,Video,2026-08-22 18:25,45,Completed,4,Strong Yes
+REQ-2026-012,sofia.cook@hotmail.com,Grace Okonkwo,In person,2026-08-30 21:21,45,Completed,4,Strong Yes
+REQ-2026-012,rahel.ellis505@shaw.ca,Paul Fehr,In person,2026-08-21 18:08,45,Completed,2,No
+REQ-2026-012,rosa.abebe@gmail.com,Arjun Mehta,Phone,2026-08-06 23:47,30,Completed,3,Yes
+REQ-2026-012,rosa.abebe@gmail.com,Grace Okonkwo,Phone,2026/08/11,30,Completed,2,No
+REQ-2026-012,aaliyah.villeneuve890@shaw.ca,Tess Morin,Panel,2026-08-27 21:15,90,Completed,2,No
+REQ-2026-012,yusuf.iyer398@gmail.com,Paul Fehr,Phone,2026-09-10 09:12,30,Completed,3,Yes
+REQ-2026-012,yusuf.iyer398@gmail.com,Grace Okonkwo,Video,2026-09-17 13:12,45,Completed,3,Yes
+REQ-2026-012,jonah.umeh@gmail.com,Grace Okonkwo,Panel,2026-08-07 12:36,60,Completed,4,Strong Yes
+REQ-2026-012,mohammed.kaur843@gmail.com,Tess Morin,Video,2026-08-17 11:22,90,Completed,3,Yes
+REQ-2026-013,deepa.tesfaye406@hotmail.com,Arjun Mehta,In person,2026-12-05 10:25,45,Scheduled,,
+REQ-2026-013,nadia.wong671@hotmail.com,Grace Okonkwo,Phone,2026-12-15 17:41,45,Scheduled,,
+REQ-2026-013,quinn.mensah912@hotmail.com,Paul Fehr,Video,2026-12-17 02:44,30,Scheduled,,
+REQ-2026-013,elena.tesfaye749@outlook.com,Paul Fehr,Video,2026-12-11 19:27,90,Scheduled,,
+REQ-2026-013,winona.rossi@icloud.com,Grace Okonkwo,In person,09/12/2026 18:26,60,Scheduled,,
+REQ-2026-014,rahel.yang@shaw.ca,Tess Morin,Panel,2026-03-23 19:19,60,Completed,2,No
+REQ-2026-014,rahel.yang@shaw.ca,Luke Petrenko,In person,2026-03-31 19:19,90,Completed,4,Strong Yes
+REQ-2026-014,isabel.chen@shaw.ca,Luke Petrenko,Phone,2026-03-02 20:10,90,Completed,2,No
+REQ-2026-014,isabel.chen@shaw.ca,Paul Fehr,Video,2026-03-06 18:10,90,Completed,3,Yes
+REQ-2026-014,ivan.zhou@icloud.com,Tess Morin,Panel,2026-03-11 19:34,30,Completed,2,No
+REQ-2026-014,ivan.zhou@icloud.com,Tess Morin,Phone,2026-03-17 21:34,60,Completed,1,Strong No
+REQ-2026-014,brendan.yilma485@hotmail.com,Grace Okonkwo,Panel,2026-03-24 22:03,30,Completed,3,Yes
+REQ-2026-014,brendan.yilma485@hotmail.com,Arjun Mehta,Video,2026-03-30 01:03,45,Completed,3,Yes
+REQ-2026-014,brendan.ghebre832@yahoo.ca,Grace Okonkwo,Panel,2026-02-16 23:19,90,Completed,4,Strong Yes
+REQ-2026-014,brendan.ghebre832@yahoo.ca,Paul Fehr,Phone,2026-02-23 23:19,45,Completed,3,Yes
+REQ-2026-014,paolo.osei@icloud.com,Luke Petrenko,Video,2026-02-25 19:29,45,Completed,2,No
+REQ-2026-014,paolo.osei@icloud.com,Paul Fehr,Phone,2026-03-01 19:29,45,Completed,1,Strong No
+REQ-2026-014,rosa.abebe@hotmail.com,Tess Morin,Video,2026-03-28 15:20,30,Completed,4,Strong Yes
+REQ-2026-014,rosa.beardy486@gmail.com,Tess Morin,Panel,2026-03-02 12:55,60,Completed,2,No
+REQ-2026-014,ethan.singh@outlook.com,Luke Petrenko,Video,2026-03-03 20:37,45,Completed,3,Yes
+REQ-2026-014,ethan.singh@outlook.com,Paul Fehr,Video,2026-03-09 21:37,60,Completed,3,Yes
+REQ-2026-014,deepa.haile770@gmail.com,Tess Morin,Panel,2026-03-10 00:37,60,Completed,4,Strong Yes
+REQ-2026-014,omar.harper@gmail.com,Luke Petrenko,In person,2026-02-16 22:23,45,Completed,1,Strong No
+REQ-2026-014,yusuf.fitzgerald558@yahoo.ca,Grace Okonkwo,Phone,2026-03-31 23:19,30,Completed,4,Strong Yes
+REQ-2026-014,victor.wong588@gmail.com,Grace Okonkwo,Phone,2026-02-15 21:48,30,Completed,4,Strong Yes
+REQ-2026-014,victor.wong588@gmail.com,Luke Petrenko,Video,2026-02-21 22:48,45,Completed,3,Yes
+REQ-2026-014,paolo.mensah@yahoo.ca,Paul Fehr,Phone,2026-03-03 16:17,45,Completed,1,Strong No
+REQ-2026-014,carlos.campbell65@outlook.com,Tess Morin,Panel,2026-02-28 20:00,60,Completed,4,Strong Yes
+REQ-2026-014,rahel.okafor707@gmail.com,Tess Morin,Panel,2026-03-17 21:36,45,Completed,3,Yes
+REQ-2026-014,rahel.okafor707@gmail.com,Luke Petrenko,Panel,2026-03-21 18:36,90,Completed,3,Yes
+REQ-2026-014,kofi.chen@yahoo.ca,Tess Morin,Video,2026-03-08 22:41,30,Completed,3,Yes
+REQ-2026-014,kofi.chen@yahoo.ca,Paul Fehr,Video,2026-03-15 21:41,45,Completed,2,No
+REQ-2026-014,uma.ahmed@yahoo.ca,Paul Fehr,Phone,08/03/2026 14:12,45,Completed,3,Yes
+REQ-2026-014,uma.ahmed@yahoo.ca,Luke Petrenko,In person,2026/03/14,45,Completed,3,Yes
+REQ-2026-014,owen.bouchard77@icloud.com,Arjun Mehta,In person,2026-03-18 17:35,90,Completed,3,Yes
+REQ-2026-014,owen.bouchard77@icloud.com,Tess Morin,Video,"March 23, 2026",45,Completed,2,No
+REQ-2026-015,gwen.zielinski71@yahoo.ca,Paul Fehr,Video,2026-09-27 15:12,60,Completed,4,Strong Yes
+REQ-2026-015,gwen.zielinski71@yahoo.ca,Paul Fehr,Phone,2026-10-01 15:12,30,Completed,3,Yes
+REQ-2026-015,rahel.tremblay55@yahoo.ca,Luke Petrenko,Panel,2026-09-13 21:10,90,Completed,3,Yes
+REQ-2026-015,noah.nwosu554@shaw.ca,Tess Morin,In person,2026-09-22 16:29,30,Completed,4,Strong Yes
+REQ-2026-015,noah.nwosu554@shaw.ca,Arjun Mehta,In person,2026-09-30 16:29,45,Completed,3,Yes
+REQ-2026-015,jasmine.usman@gmail.com,Paul Fehr,In person,2026-09-28 14:53,45,Completed,3,Yes
+REQ-2026-015,jasmine.usman@gmail.com,Paul Fehr,Phone,2026/10/03,60,Completed,4,Strong Yes
+REQ-2026-015,pita.delorme@shaw.ca,Arjun Mehta,Phone,2026-09-11 22:57,90,Completed,2,No
+REQ-2026-015,pita.delorme@shaw.ca,Tess Morin,Panel,09/19/2026,45,Completed,2,No
+REQ-2026-015,fiona.quintal171@shaw.ca,Luke Petrenko,Phone,2026-09-30 21:40,30,Completed,3,Yes
+REQ-2026-015,fiona.quintal171@shaw.ca,Arjun Mehta,Video,2026/10/08,45,Completed,1,Strong No
+REQ-2026-015,maya.vasquez558@hotmail.com,Paul Fehr,In person,2026-09-25 21:48,60,Completed,1,Strong No
+REQ-2026-015,marcus.ramirez@outlook.com,Tess Morin,Panel,2026-09-30 02:32,45,Completed,3,Yes
+REQ-2026-015,tariq.mckay207@hotmail.com,Tess Morin,Panel,2026-10-08 01:35,90,Completed,2,No
+REQ-2026-015,jasmine.nguyen@gmail.com,Arjun Mehta,Video,24-Sep-2026,30,Completed,3,Yes
+REQ-2026-015,nadia.abebe@outlook.com,Luke Petrenko,Video,29/09/2026 17:27,45,Completed,3,Yes
+REQ-2026-015,dakota.lavallee@gmail.com,Arjun Mehta,Phone,2026-10-14 02:57,30,Completed,2,No
+REQ-2026-015,dakota.lavallee@gmail.com,Luke Petrenko,Panel,2026-10-18 23:57,30,Completed,2,No
+REQ-2026-015,omar.delorme301@shaw.ca,Grace Okonkwo,Phone,2026-09-08 22:05,45,Completed,3,Yes
+REQ-2026-015,chidi.tesfaye942@gmail.com,Luke Petrenko,In person,02/10/2026 16:28,30,Completed,4,Strong Yes
+REQ-2026-015,emeka.kowalski@shaw.ca,Grace Okonkwo,Panel,2026-09-13 23:51,45,Completed,3,Yes
+REQ-2026-015,emeka.kowalski@shaw.ca,Tess Morin,Panel,2026-09-19 01:51,60,Completed,4,Strong Yes
+REQ-2026-016,paolo.kowalski148@hotmail.com,Paul Fehr,Panel,2026-11-22 13:32,45,Completed,4,Strong Yes
+REQ-2026-016,tomas.haile274@gmail.com,Grace Okonkwo,Panel,2026-11-09 20:20,45,Completed,2,No
+REQ-2026-016,hana.yang288@gmail.com,Aisha Rahman,Phone,2026-11-01 15:17,30,Completed,2,No
+REQ-2026-016,yohannes.hassan593@hotmail.com,Arjun Mehta,Phone,2026-11-10 00:47,45,Completed,3,Yes
+REQ-2026-016,yohannes.hassan593@hotmail.com,Aisha Rahman,Phone,2026-11-16 00:47,60,Completed,3,Yes
+REQ-2026-017,dakota.ramirez96@hotmail.com,Aisha Rahman,Panel,2026-04-30 23:29,90,Completed,3,Yes
+REQ-2026-017,nolan.yang739@shaw.ca,Paul Fehr,Video,2026-04-02 18:21,60,Completed,2,No
+REQ-2026-017,farah.zielinski154@outlook.com,Tess Morin,Phone,2026-04-26 20:57,30,Completed,3,Yes
+REQ-2026-017,yara.rossi33@gmail.com,Arjun Mehta,In person,"May 09, 2026",90,Completed,1,Strong No
+REQ-2026-017,jamal.gill567@hotmail.com,Aisha Rahman,Video,03/30/2026,45,Completed,2,No
+REQ-2026-017,jamal.gill567@hotmail.com,Arjun Mehta,Phone,2026-04-06 11:18,60,Completed,2,No
+REQ-2026-017,maya.lavallee791@yahoo.ca,Aisha Rahman,In person,2026-05-04 18:47,60,Completed,2,No
+REQ-2026-017,ophelia.bouchard343@icloud.com,Arjun Mehta,Phone,"April 11, 2026",60,Completed,1,Strong No
+REQ-2026-017,ophelia.bouchard343@icloud.com,Tess Morin,Phone,2026-04-15 10:07,60,Completed,3,Yes
+REQ-2026-017,kateri.umeh650@icloud.com,Paul Fehr,Panel,2026-04-24 16:11,60,Completed,3,Yes
+REQ-2026-017,elena.kowalski3@shaw.ca,Arjun Mehta,Panel,2026-04-16 23:20,90,Completed,3,Yes
+REQ-2026-017,elena.kowalski3@shaw.ca,Tess Morin,Phone,04/25/2026,90,Completed,4,Strong Yes
+REQ-2026-017,gwen.abebe798@shaw.ca,Paul Fehr,Phone,2026-05-04 21:03,45,Completed,2,No
+REQ-2026-017,amara.wong@outlook.com,Arjun Mehta,Panel,05/03/2026,60,Completed,3,Yes
+REQ-2026-017,fiona.cook434@shaw.ca,Arjun Mehta,Video,2026-04-24 08:28,90,Completed,2,No
+REQ-2026-017,fiona.cook434@shaw.ca,Tess Morin,Video,2026-04-30 08:28,45,Completed,2,No
+REQ-2026-017,helen.campbell628@gmail.com,Tess Morin,Video,04/04/2026,45,Completed,2,No
+REQ-2026-017,helen.campbell628@gmail.com,Paul Fehr,Phone,2026/04/12,60,Completed,2,No
+REQ-2026-017,chloe.yang@outlook.com,Aisha Rahman,Panel,2026-04-09 23:02,45,Completed,3,Yes
+REQ-2026-017,helen.vasquez@hotmail.com,Grace Okonkwo,Panel,2026-03-25 01:06,90,Completed,1,Strong No
+REQ-2026-017,zeke.hassan528@yahoo.ca,Paul Fehr,Panel,06/04/2026 17:22,60,Completed,4,Strong Yes
+REQ-2026-017,zeke.hassan528@yahoo.ca,Arjun Mehta,In person,2026-04-14 17:22,90,Completed,1,Strong No
+REQ-2026-017,xavier.spence83@icloud.com,Paul Fehr,Panel,2026-04-18 00:34,45,Completed,4,Strong Yes
+REQ-2026-017,xavier.spence83@icloud.com,Arjun Mehta,In person,2026-04-23 00:34,30,Completed,3,Yes
+REQ-2026-017,ethan.gill@hotmail.com,Tess Morin,Video,2026-04-04 13:37,30,Completed,3,Yes
+REQ-2026-017,ethan.gill@hotmail.com,Grace Okonkwo,Video,2026-04-08 10:37,30,Completed,1,Strong No
+REQ-2026-017,noah.whitehorse672@outlook.com,Tess Morin,Phone,2026-04-10 00:22,90,Completed,3,Yes
+REQ-2026-017,noah.whitehorse672@outlook.com,Tess Morin,Video,2026-04-15 02:22,60,Completed,1,Strong No
+REQ-2026-017,yohannes.pereira@gmail.com,Paul Fehr,Phone,2026-05-02 11:28,45,Completed,1,Strong No
+REQ-2026-017,yohannes.pereira@gmail.com,Paul Fehr,In person,2026-05-07 11:28,30,Completed,4,Strong Yes
+REQ-2026-017,carlos.spence@yahoo.ca,Arjun Mehta,Panel,2026-04-09 19:24,30,Completed,2,No
+REQ-2026-018,paolo.flett987@shaw.ca,Marc Tétrault,Phone,01-Apr-2026,30,Completed,3,Yes
+REQ-2026-018,aiden.whitehorse@shaw.ca,Paul Fehr,Phone,2026-04-06 17:22,45,Completed,3,Yes
+REQ-2026-018,aiden.whitehorse@shaw.ca,Paul Fehr,In person,04/11/2026,45,Completed,1,Strong No
+REQ-2026-018,kofi.vasquez578@outlook.com,Marc Tétrault,Phone,15/03/2026 16:38,45,Completed,4,Strong Yes
+REQ-2026-018,mohammed.spence275@gmail.com,Marc Tétrault,Panel,2026-03-14 18:56,45,Completed,3,Yes
+REQ-2026-018,mohammed.spence275@gmail.com,Marc Tétrault,Panel,2026-03-21 18:56,30,Completed,4,Strong Yes
+REQ-2026-018,aiden.tesfaye@outlook.com,Paul Fehr,Phone,08-Apr-2026,90,Completed,3,Yes
+REQ-2026-018,isabel.villeneuve500@icloud.com,Paul Fehr,In person,2026-03-20 14:59,45,Completed,2,No
+REQ-2026-018,isabel.villeneuve500@icloud.com,Paul Fehr,Panel,26-Mar-2026,30,Completed,2,No
+REQ-2026-018,lena.okafor@icloud.com,Grace Okonkwo,Panel,2026-04-17 13:19,30,Completed,4,Strong Yes
+REQ-2026-018,rahel.spence455@shaw.ca,Arjun Mehta,In person,2026-03-11 15:20,30,Completed,2,No
+REQ-2026-018,ibrahim.hassan421@hotmail.com,Paul Fehr,Panel,2026-04-18 09:37,45,Completed,4,Strong Yes
+REQ-2026-018,ibrahim.hassan421@hotmail.com,Marc Tétrault,Video,2026-04-22 09:37,60,Completed,4,Strong Yes
+REQ-2026-018,ben.okafor@shaw.ca,Paul Fehr,Phone,2026-04-20 00:31,60,Completed,2,No
+REQ-2026-018,ben.okafor@shaw.ca,Tess Morin,Phone,2026-04-24 22:31,30,Completed,4,Strong Yes
+REQ-2026-018,farah.kowalski572@hotmail.com,Marc Tétrault,Phone,2026-04-18 15:38,60,Completed,4,Strong Yes
+REQ-2026-018,aiden.spence@icloud.com,Grace Okonkwo,Video,2026-03-24 08:09,60,Completed,3,Yes
+REQ-2026-018,aiden.spence@icloud.com,Grace Okonkwo,Video,2026-03-29 11:09,60,Completed,4,Strong Yes
+REQ-2026-018,quinn.sandhu484@yahoo.ca,Grace Okonkwo,Panel,2026-04-06 23:14,30,Completed,3,Yes
+REQ-2026-018,fiona.ellis648@gmail.com,Paul Fehr,Panel,2026-03-18 13:11,45,Completed,2,No
+REQ-2026-018,helen.delorme@shaw.ca,Paul Fehr,In person,2026-03-29 10:34,45,Completed,1,Strong No
+REQ-2026-018,hiroshi.villeneuve132@icloud.com,Paul Fehr,Phone,2026-03-22 20:52,60,Completed,4,Strong Yes
+REQ-2026-018,hiroshi.villeneuve132@icloud.com,Paul Fehr,Video,2026-03-24 21:52,60,Completed,3,Yes
+REQ-2026-018,priya.ahmed954@gmail.com,Grace Okonkwo,Video,2026-03-23 13:08,90,Completed,4,Strong Yes
+REQ-2026-018,priya.ahmed954@gmail.com,Arjun Mehta,In person,2026-03-28 11:08,30,Completed,2,No
+REQ-2026-018,bethany.ibrahim303@gmail.com,Arjun Mehta,Phone,2026-03-14 15:44,45,Completed,1,Strong No
+REQ-2026-018,bethany.ibrahim303@gmail.com,Arjun Mehta,Panel,19-Mar-2026,60,Completed,2,No
+REQ-2026-018,maya.spence443@gmail.com,Grace Okonkwo,Panel,2026-03-29 15:12,60,Completed,2,No
+REQ-2026-018,ben.desjardins@yahoo.ca,Tess Morin,Phone,2026-03-12 12:22,30,Completed,2,No
+REQ-2026-018,bianca.sandhu@icloud.com,Paul Fehr,Video,01/04/2026 01:14,45,Completed,2,No
+REQ-2026-018,nadia.flett853@shaw.ca,Marc Tétrault,Phone,2026-03-17 12:37,45,Completed,1,Strong No
+REQ-2026-018,nadia.patel510@icloud.com,Arjun Mehta,Panel,2026-04-01 22:05,30,Completed,2,No
+REQ-2026-018,kateri.johnson170@hotmail.com,Arjun Mehta,Panel,2026-04-18 21:56,30,Completed,1,Strong No
+REQ-2026-018,kateri.johnson170@hotmail.com,Paul Fehr,Panel,2026-04-23 18:56,90,Completed,3,Yes
+REQ-2026-019,gwen.zhou937@gmail.com,Arjun Mehta,Phone,2026-08-24 15:24,45,Completed,3,Yes
+REQ-2026-019,helen.ghebre596@shaw.ca,Paul Fehr,Phone,2026-08-29 16:30,30,Completed,2,No
+REQ-2026-020,deepa.nwosu@shaw.ca,Arjun Mehta,In person,25-Aug-2026,45,Completed,3,Yes
+REQ-2026-020,dakota.desjardins274@shaw.ca,Darlene Spence,Phone,2026-08-29 20:50,90,Completed,1,Strong No
+REQ-2026-020,jasmine.cook390@yahoo.ca,Darlene Spence,In person,2026-09-01 22:14,90,Completed,3,Yes
+REQ-2026-020,ivan.monias@outlook.com,Arjun Mehta,Panel,2026-10-02 12:27,60,Completed,2,No
+REQ-2026-020,lucia.quintal485@yahoo.ca,Paul Fehr,Video,2026-08-30 00:09,45,Completed,3,Yes
+REQ-2026-020,lucia.quintal485@yahoo.ca,Darlene Spence,In person,2026-09-06 23:09,30,Completed,3,Yes
+REQ-2026-020,owen.flett471@icloud.com,Paul Fehr,Video,2026-09-05 17:03,60,Completed,2,No
+REQ-2026-020,jasmine.abebe686@yahoo.ca,Darlene Spence,Phone,09/07/2026,45,Completed,4,Strong Yes
+REQ-2026-020,gurpreet.lavallee150@icloud.com,Paul Fehr,In person,2026-09-18 20:47,90,Completed,1,Strong No
+REQ-2026-020,kateri.rossi549@hotmail.com,Arjun Mehta,In person,2026-09-27 15:02,45,Completed,3,Yes
+REQ-2026-020,kateri.rossi549@hotmail.com,Darlene Spence,In person,01/10/2026 19:02,30,Completed,1,Strong No
+REQ-2026-020,nkechi.rossi131@shaw.ca,Grace Okonkwo,Panel,2026/09/21,45,Completed,2,No
+REQ-2026-020,inés.osei739@yahoo.ca,Paul Fehr,Video,2026-09-27 15:39,45,Completed,2,No
+REQ-2026-020,inés.osei739@yahoo.ca,Darlene Spence,In person,2026-10-02 14:39,45,Completed,3,Yes
+REQ-2026-020,bethany.yilma@hotmail.com,Grace Okonkwo,In person,2026-09-20 15:18,60,Completed,2,No
+REQ-2026-021,gabriel.vasquez@hotmail.com,Tess Morin,In person,30-Mar-2026,30,Completed,2,No
+REQ-2026-021,jonah.jensen412@yahoo.ca,Darlene Spence,Phone,2026-04-10 19:21,30,Completed,3,Yes
+REQ-2026-021,noah.umeh387@hotmail.com,Grace Okonkwo,In person,08-Apr-2026,90,Completed,4,Strong Yes
+REQ-2026-021,noah.umeh387@hotmail.com,Arjun Mehta,Phone,11-Apr-2026,45,Completed,3,Yes
+REQ-2026-021,ivan.monias567@yahoo.ca,Darlene Spence,Video,2026-04-19 22:58,45,Completed,3,Yes
+REQ-2026-021,ben.mensah792@gmail.com,Arjun Mehta,In person,2026-04-27 09:17,60,Completed,3,Yes
+REQ-2026-021,ben.mensah792@gmail.com,Tess Morin,In person,2026-05-02 10:17,30,Completed,4,Strong Yes
+REQ-2026-021,farah.ahmed790@icloud.com,Paul Fehr,Video,2026-05-16 11:21,30,Completed,2,No
+REQ-2026-021,valentina.abebe95@gmail.com,Tess Morin,Phone,2026/05/09,60,Completed,2,No
+REQ-2026-021,maya.fontaine383@shaw.ca,Paul Fehr,Video,2026-05-07 09:27,45,Completed,2,No
+REQ-2026-021,gabriel.monias@yahoo.ca,Arjun Mehta,Phone,2026-05-04 14:54,45,Completed,2,No
+REQ-2026-021,gabriel.monias@yahoo.ca,Paul Fehr,Panel,2026-05-09 12:54,60,Completed,2,No
+REQ-2026-022,elena.johnson637@yahoo.ca,Arjun Mehta,In person,2026-05-11 15:09,60,Completed,3,Yes
+REQ-2026-022,yara.beardy@yahoo.ca,Tess Morin,Video,2026-04-10 02:12,45,Completed,1,Strong No
+REQ-2026-022,nolan.zielinski@shaw.ca,Arjun Mehta,Panel,05/09/2026,45,Completed,2,No
+REQ-2026-022,abel.mckay@gmail.com,Grace Okonkwo,In person,2026-04-16 15:49,45,Completed,2,No
+REQ-2026-022,abel.mckay@gmail.com,Paul Fehr,In person,2026-04-19 18:49,45,Completed,3,Yes
+REQ-2026-022,leila.ibrahim129@outlook.com,Tess Morin,Phone,2026-05-02 01:07,45,Completed,2,No
+REQ-2026-022,nkechi.vasquez903@icloud.com,Paul Fehr,In person,2026-04-14 19:38,30,Completed,3,Yes
+REQ-2026-022,chloe.bergeron945@hotmail.com,Darlene Spence,Video,"April 19, 2026",60,Completed,1,Strong No
+REQ-2026-022,tariq.jensen@hotmail.com,Grace Okonkwo,Panel,2026-05-15 10:33,90,Completed,2,No
+REQ-2026-022,victor.spence@gmail.com,Tess Morin,Phone,2026-04-06 15:00,60,Completed,3,Yes
+REQ-2026-022,victor.spence@gmail.com,Tess Morin,Video,04/11/2026,90,Completed,3,Yes
+REQ-2026-022,amara.pereira@outlook.com,Grace Okonkwo,Phone,2026-05-14 13:05,45,Completed,4,Strong Yes
+REQ-2026-022,priya.quintal125@shaw.ca,Tess Morin,Phone,2026-05-02 15:00,45,Completed,3,Yes
+REQ-2026-022,priya.quintal125@shaw.ca,Darlene Spence,Video,2026-05-09 16:00,45,Completed,1,Strong No
+REQ-2026-022,grace.haile382@gmail.com,Arjun Mehta,Panel,2026-05-05 21:24,30,Completed,3,Yes
+REQ-2026-022,grace.haile382@gmail.com,Grace Okonkwo,Panel,2026-05-11 23:24,45,Completed,1,Strong No
+REQ-2026-022,nadia.yang@icloud.com,Grace Okonkwo,Phone,2026-04-09 15:23,45,Completed,3,Yes
+REQ-2026-022,pita.ahmed913@gmail.com,Darlene Spence,Phone,2026-04-07 09:31,30,Completed,1,Strong No
+REQ-2026-022,pita.ahmed913@gmail.com,Grace Okonkwo,Phone,2026-04-12 11:31,30,Completed,3,Yes
+REQ-2026-022,khalid.osei@outlook.com,Grace Okonkwo,Panel,2026-04-10 18:22,60,Completed,4,Strong Yes
+REQ-2026-022,khalid.osei@outlook.com,Darlene Spence,Panel,2026-04-13 17:22,90,Completed,3,Yes
+REQ-2026-022,vikram.villeneuve27@shaw.ca,Grace Okonkwo,In person,2026/04/22,45,Completed,1,Strong No
+REQ-2026-022,vikram.villeneuve27@shaw.ca,Grace Okonkwo,Panel,2026-04-25 19:14,60,Completed,3,Yes
+REQ-2026-022,inés.johnson@gmail.com,Grace Okonkwo,In person,"March 31, 2026",45,Completed,2,No

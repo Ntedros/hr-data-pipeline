@@ -1,0 +1,25 @@
+# Local run: a Postgres database plus the pipeline.
+#   docker compose up --build
+# Reports land in ./reports, and the database is on localhost:5432 (user/password: hiring).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: hiring
+      POSTGRES_PASSWORD: hiring
+      POSTGRES_DB: hiring
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hiring"]
+      interval: 2s
+      retries: 20
+  pipeline:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://hiring:hiring@db:5432/hiring
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
