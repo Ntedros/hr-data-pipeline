@@ -1,0 +1,43 @@
+{
+  "run_at": "2026-12-04T05:31:36+00:00",
+  "rows_in": {
+    "team.csv": 14,
+    "requisitions.xlsx": 23,
+    "ats_applications.csv": 958,
+    "merged_duplicates": 23,
+    "ats_interviews.csv": 336,
+    "ats_offers.csv": 124,
+    "hris_employees.csv": 25
+  },
+  "clean": {
+    "departments": 7,
+    "locations": 4,
+    "team": 14,
+    "sources": 9,
+    "jobs": 22,
+    "candidates": 854,
+    "applications": 931,
+    "stage_events": 3028,
+    "interviews": 333,
+    "scorecards": 328,
+    "offers": 123,
+    "employees": 25
+  },
+  "loaded": {
+    "departments": 7,
+    "locations": 4,
+    "team_members": 14,
+    "sources": 9,
+    "jobs": 22,
+    "candidates": 854,
+    "applications": 931,
+    "stage_events": 3028,
+    "interviews": 333,
+    "scorecards": 328,
+    "offers": 123,
+    "employees": 25
+  },
+  "errors": 9,
+  "warnings": 46,
+  "quarantined": 9
+}

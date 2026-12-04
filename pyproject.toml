@@ -1,0 +1,15 @@
+[project]
+name = "hrpipeline"
+version = "1.0.0"
+description = "Cleans messy ATS and HRIS exports, checks data quality, and loads a hiring database."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I", "SIM"]
+ignore = ["SIM905"]  # name lists read better as text
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
