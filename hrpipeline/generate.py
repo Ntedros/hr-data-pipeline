@@ -427,10 +427,9 @@ def generate(out: Path, seed: int = 7, today: date | None = None) -> dict:
             if reached == "offer" and hired < hires_needed and rng.random() < 0.8:
                 reached, status = "hired", "hired"
                 hired += 1
-            elif req["_status"] in ("Filled", "Closed") or applied.date() < today - timedelta(days=40):
-                if rng.random() < 0.9:
-                    status = "rejected" if rng.random() < 0.85 else "withdrawn"
-                    reason = rng.choice(REJECT_REASONS if status == "rejected" else WITHDRAW_REASONS)
+            elif (req["_status"] in ("Filled", "Closed") or applied.date() < today - timedelta(days=40)) and rng.random() < 0.9:
+                status = "rejected" if rng.random() < 0.85 else "withdrawn"
+                reason = rng.choice(REJECT_REASONS if status == "rejected" else WITHDRAW_REASONS)
             days_in = {"applied": 0, "screen": 4, "hm_review": 9, "interview": 16, "offer": 24, "hired": 31}[reached]
             stage_updated = applied + timedelta(days=days_in + rng.randint(0, 4), hours=rng.randint(0, 6))
             if stage_updated.date() > today:
