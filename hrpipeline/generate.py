@@ -95,7 +95,14 @@ ROLES = [
         1,
     ),
     ("Software Developer", "Engineering", "full_time", (75000, 95000), ["TypeScript", "React", "SQL", "Git"], 2),
-    ("QA Analyst", "Engineering", "full_time", (58000, 68000), ["Test Automation", "Playwright", "SQL", "Bug Tracking"], 1),
+    (
+        "QA Analyst",
+        "Engineering",
+        "full_time",
+        (58000, 68000),
+        ["Test Automation", "Playwright", "SQL", "Bug Tracking"],
+        1,
+    ),
     (
         "Payroll Administrator",
         "Finance",

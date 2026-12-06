@@ -51,7 +51,9 @@ def _insert(cur, table: str, rows: list[dict], cols: list[str]) -> list[int]:
 
 
 def load(result: Result, dsn: str) -> dict:
-    with psycopg.connect(dsn, prepare_threshold=None) as conn:  # no prepared statements (safe behind a pooler); one transaction: commits on success, rolls back on error
+    # No prepared statements, so it works behind a connection pooler.
+    # One transaction: commits on success, rolls back on error.
+    with psycopg.connect(dsn, prepare_threshold=None) as conn:
         apply_schema(conn)
         cur = conn.cursor()
         cur.execute(f"truncate {', '.join(DATA_TABLES)} restart identity cascade")
