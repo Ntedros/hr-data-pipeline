@@ -1,43 +1,43 @@
 {
-  "run_at": "2026-12-04T05:31:36+00:00",
+  "run_at": "2026-12-06T20:43:09+00:00",
   "rows_in": {
-    "team.csv": 14,
-    "requisitions.xlsx": 23,
-    "ats_applications.csv": 958,
-    "merged_duplicates": 23,
-    "ats_interviews.csv": 336,
-    "ats_offers.csv": 124,
-    "hris_employees.csv": 25
+    "team.csv": 15,
+    "requisitions.xlsx": 26,
+    "ats_applications.csv": 989,
+    "merged_duplicates": 22,
+    "ats_interviews.csv": 332,
+    "ats_offers.csv": 106,
+    "hris_employees.csv": 17
   },
   "clean": {
-    "departments": 7,
+    "departments": 8,
     "locations": 4,
-    "team": 14,
+    "team": 15,
     "sources": 9,
-    "jobs": 22,
-    "candidates": 854,
-    "applications": 931,
-    "stage_events": 3028,
-    "interviews": 333,
-    "scorecards": 328,
-    "offers": 123,
-    "employees": 25
+    "jobs": 25,
+    "candidates": 900,
+    "applications": 964,
+    "stage_events": 3076,
+    "interviews": 328,
+    "scorecards": 324,
+    "offers": 104,
+    "employees": 17
   },
   "loaded": {
-    "departments": 7,
+    "departments": 8,
     "locations": 4,
-    "team_members": 14,
+    "team_members": 15,
     "sources": 9,
-    "jobs": 22,
-    "candidates": 854,
-    "applications": 931,
-    "stage_events": 3028,
-    "interviews": 333,
-    "scorecards": 328,
-    "offers": 123,
-    "employees": 25
+    "jobs": 25,
+    "candidates": 900,
+    "applications": 964,
+    "stage_events": 3076,
+    "interviews": 328,
+    "scorecards": 324,
+    "offers": 104,
+    "employees": 17
   },
-  "errors": 9,
+  "errors": 10,
   "warnings": 46,
-  "quarantined": 9
+  "quarantined": 10
 }

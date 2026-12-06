@@ -29,13 +29,14 @@ Fitzgerald Gill Hassan Ibrahim Jensen Kowalski Lambert McKay Nwosu Osei Pereira 
 Villeneuve Whitehorse Yang Zhou Beardy Cook Flett Harper Spence Monias Mercredi""".split()
 
 DEPARTMENTS = [
-    "Community Support",
-    "Residential Services",
+    "Sales",
+    "Engineering",
     "Contact Centre",
     "Finance",
     "Information Technology",
     "People & Culture",
     "Operations",
+    "Marketing",
 ]
 DEPT_SPELLINGS = {
     "People & Culture": ["People & Culture", "people and culture", "HR / People & Culture"],
@@ -54,52 +55,36 @@ LOCATIONS = {
 ROLES = [
     # title, department, type, salary range, skills, openings
     (
-        "Community Support Worker",
-        "Community Support",
+        "Sales Development Representative",
+        "Sales",
         "full_time",
-        (38000, 44000),
-        ["CPR", "First Aid", "Crisis Intervention", "Documentation"],
+        (45000, 52000),
+        ["Prospecting", "CRM", "Cold Outreach", "Communication"],
         4,
     ),
     (
-        "Residential Support Worker (Casual)",
-        "Residential Services",
-        "casual",
-        (36000, 41000),
-        ["First Aid", "Medication Administration", "Shift Work"],
+        "Account Executive",
+        "Sales",
+        "full_time",
+        (60000, 75000),
+        ["B2B Sales", "Negotiation", "CRM", "Pipeline Management"],
+        2,
+    ),
+    (
+        "Customer Service Representative (Remote)",
+        "Contact Centre",
+        "full_time",
+        (37000, 42000),
+        ["Customer Service", "CRM", "Bilingual French", "Typing"],
         5,
     ),
     (
-        "Overnight Awake Support Worker",
-        "Residential Services",
-        "part_time",
-        (37000, 42000),
-        ["First Aid", "Crisis Intervention", "Shift Work"],
-        2,
-    ),
-    (
-        "Case Manager",
-        "Community Support",
-        "full_time",
-        (52000, 61000),
-        ["Case Management", "Assessment", "Documentation", "Social Work"],
-        2,
-    ),
-    (
-        "Program Supervisor",
-        "Residential Services",
-        "full_time",
-        (58000, 68000),
-        ["Leadership", "Scheduling", "Budgeting", "Case Management"],
-        1,
-    ),
-    (
-        "Customer Service Representative",
+        "Live Chat Agent (Remote)",
         "Contact Centre",
-        "full_time",
+        "casual",
         (35000, 39000),
-        ["Customer Service", "CRM", "Bilingual French", "Typing"],
-        6,
+        ["Live Chat", "Written Communication", "CRM", "Typing"],
+        4,
     ),
     (
         "Team Lead, Contact Centre",
@@ -109,6 +94,8 @@ ROLES = [
         ["Leadership", "Customer Service", "Coaching", "Workforce Management"],
         1,
     ),
+    ("Software Developer", "Engineering", "full_time", (75000, 95000), ["TypeScript", "React", "SQL", "Git"], 2),
+    ("QA Analyst", "Engineering", "full_time", (58000, 68000), ["Test Automation", "Playwright", "SQL", "Bug Tracking"], 1),
     (
         "Payroll Administrator",
         "Finance",
@@ -119,7 +106,7 @@ ROLES = [
     ),
     ("Senior Accountant", "Finance", "full_time", (70000, 82000), ["Accounting", "CPA", "Excel", "Audit"], 1),
     (
-        "IT Support Analyst",
+        "IT Systems Analyst",
         "Information Technology",
         "full_time",
         (52000, 62000),
@@ -152,12 +139,28 @@ ROLES = [
         1,
     ),
     (
-        "Driver (Class 4)",
+        "Office Administrator",
         "Operations",
         "part_time",
-        (36000, 40000),
-        ["Class 4 Licence", "Safe Driving", "Customer Service"],
-        2,
+        (38000, 43000),
+        ["Reception", "Scheduling", "Microsoft 365", "Customer Service"],
+        1,
+    ),
+    (
+        "Marketing Coordinator",
+        "Marketing",
+        "full_time",
+        (50000, 58000),
+        ["Content Writing", "Social Media", "Canva", "Analytics"],
+        1,
+    ),
+    (
+        "Digital Marketing Specialist",
+        "Marketing",
+        "full_time",
+        (60000, 70000),
+        ["Google Ads", "SEO", "HubSpot", "Analytics"],
+        1,
     ),
 ]
 
@@ -179,28 +182,30 @@ RECRUITERS = [
     ("Simone Akande", "Recruitment Coordinator"),
 ]
 MANAGERS = [
-    ("Lori Desrosiers", "Director, Community Support"),
-    ("Kent Malcolm", "Manager, Residential Services"),
+    ("Lori Desrosiers", "Director, Sales"),
+    ("Kent Malcolm", "Engineering Manager"),
     ("Renee Bouchard", "Contact Centre Manager"),
     ("Luke Petrenko", "Controller"),
     ("Aisha Rahman", "IT Manager"),
     ("Marc Tétrault", "Director, People & Culture"),
     ("Darlene Spence", "Operations Manager"),
+    ("Nadia Whitehorse", "Marketing Manager"),
 ]
 INTERVIEWERS = [
-    ("Tess Morin", "Senior Support Worker"),
-    ("Arjun Mehta", "Program Supervisor"),
+    ("Tess Morin", "Senior Account Executive"),
+    ("Arjun Mehta", "Sales Team Lead"),
     ("Grace Okonkwo", "HR Generalist"),
-    ("Paul Fehr", "Team Lead"),
+    ("Paul Fehr", "Senior Software Developer"),
 ]
 MANAGER_FOR = {
-    "Community Support": 0,
-    "Residential Services": 1,
+    "Sales": 0,
+    "Engineering": 1,
     "Contact Centre": 2,
     "Finance": 3,
     "Information Technology": 4,
     "People & Culture": 5,
     "Operations": 6,
+    "Marketing": 7,
 }
 
 STAGES_EXPORT = {  # canonical stage: spellings the ATS export uses
@@ -218,7 +223,7 @@ REJECT_REASONS = [
     "Better qualified candidate",
     "No response",
     "Failed reference check",
-    "Not available for required shifts",
+    "Not available for the required schedule",
 ]
 WITHDRAW_REASONS = ["Accepted another offer", "Withdrew - relocation", "Withdrew - pay"]
 
@@ -289,19 +294,19 @@ def make_person(rng: random.Random, used: set[str]) -> Person:
     )
     title = rng.choice(
         [
-            "Support Worker",
+            "Sales Associate",
             "Student",
             "Customer Service Agent",
             "Retail Associate",
             "Cook",
-            "Health Care Aide",
+            "Bank Teller",
             "Administrative Assistant",
             "Analyst",
             "Accountant",
             "Coordinator",
             "Team Lead",
             "Unemployed",
-            "Educational Assistant",
+            "Marketing Assistant",
             "Security Guard",
         ]
     )
@@ -311,7 +316,7 @@ def make_person(rng: random.Random, used: set[str]) -> Person:
             "Shoppers Drug Mart",
             "Manitoba Hydro",
             "Canada Life",
-            "WRHA",
+            "Wawanesa",
             "Red River College",
             "University of Manitoba",
             "Bell MTS",

@@ -1,125 +1,107 @@
 Req,Candidate Email,Salary,Status,Sent,Responded,Start Date
-REQ-2026-001,aiden.fitzgerald652@outlook.com,"$39,000",Declined,2026-09-29 12:08,02/10/2026 12:08,15/10/2026 00:00
-REQ-2026-001,owen.iyer523@shaw.ca,"$41,500",Accepted,2026-10-05 11:30,2026-10-07 11:30,"October 23, 2026"
-REQ-2026-001,chloe.zielinski303@hotmail.com,"$40,000",Accepted,2026/09/29,2026-09-30 15:17,2026-10-10
-REQ-2026-001,owen.iyer523@shaw.ca,"$41,000",Accepted,2026-10-06 21:00,2026-10-09 21:00,2026-10-16
-REQ-2026-001,marcus.villeneuve478@shaw.ca,"$40,500",Sent,2026-09-27 07:18,,10/07/2026
-REQ-2026-001,lena.flett673@yahoo.ca,"$40,500",Declined,2026-10-28 08:48,2026-10-30 08:48,2026-11-10
-REQ-2026-002,dawit.chen@outlook.com,"$42,000",Declined,2026-11-20 09:56,2026-11-23 09:56,2026-12-06
-REQ-2026-002,mekdes.bouchard@outlook.com,"$42,500",Declined,2026-10-30 12:57,2026-10-31 12:57,2026-11-20
-REQ-2026-002,rosa.cook265@hotmail.com,"$41,500",Accepted,2026-12-09 22:36,"December 11, 2026",2026-12-22
-REQ-2026-002,sami.whitehorse571@gmail.com,"$42,500",Accepted,2026-10-29 07:56,2026-10-31 07:56,2026-11-12
-REQ-2026-002,zara.mckay68@hotmail.com,"$38,000",Declined,2026-11-20 16:53,2026-11-21 16:53,2026-12-02
-REQ-2026-003,fatima.kaur740@hotmail.com,"$36,500",Accepted,2026-03-19 14:54,"March 22, 2026",2026-04-01
-REQ-2026-003,bethany.monias@yahoo.ca,"$40,500",Accepted,2026-04-01 20:01,2026-04-06 20:01,2026-04-14
-REQ-2026-003,valentina.umeh565@outlook.com,"$38,500",Accepted,2026-03-25 08:13,2026-03-29 08:13,2026-04-14
-REQ-2026-003,elena.beardy792@icloud.com,"$39,500",Accepted,2026-03-04 15:00,2026-03-05 15:00,2026-03-20
-REQ-2026-003,chidi.zielinski@icloud.com,"$39,500",Accepted,2026-03-09 17:48,"March 11, 2026",2026-03-19
-REQ-2026-004,hamid.usman857@outlook.com,"$36,500",Accepted,2026-03-16 15:20,19/03/2026 15:20,2026-04-02
-REQ-2026-004,fatima.haile549@outlook.com,"$37,500",Declined,2026-04-08 18:12,2026-04-13 18:12,2026-04-27
-REQ-2026-004,brendan.campbell747@yahoo.ca,"$40,000",Accepted,2026-04-21 10:57,2026-04-22 10:57,05/10/2026
-REQ-2026-004,carlos.singh@gmail.com,"$37,000",Accepted,"April 21, 2026",2026-04-24 16:48,2026-05-08
-REQ-2026-004,xavier.ibrahim78@shaw.ca,"$39,500",Accepted,2026-04-20 20:23,22-Apr-2026,05/10/2026
-REQ-2026-005,isabel.fitzgerald902@yahoo.ca,"$41,500",Declined,06/10/2026 08:29,2026-10-08 08:29,18/10/2026 00:00
-REQ-2026-005,hana.okafor@shaw.ca,"$38,500",Declined,2026-09-04 13:17,2026-09-05 13:17,2026-09-16
-REQ-2026-005,ibrahim.kowalski415@icloud.com,"$37,000",Declined,2026-09-04 11:27,2026-09-06 11:27,2026-09-14
-REQ-2026-005,bianca.harper@outlook.com,"$38,500",Sent,2026-09-11 17:23,,2026-09-27
-REQ-2026-006,simran.harper69@icloud.com,"$57,500",Accepted,2026/09/10,09/11/2026,2026-09-27
-REQ-2026-006,sami.lavallee@yahoo.ca,"$53,000",Accepted,2026-09-10 15:41,2026-09-14 15:41,2026-09-24
-REQ-2026-006,ivan.kowalski338@outlook.com,"$59,500",Declined,2026-08-23 08:12,2026-08-28 08:12,2026/09/09
-REQ-2026-006,maya.usman418@icloud.com,"$56,500",Sent,09/07/2026,,2026-09-22
-REQ-2026-006,jasmine.beardy295@shaw.ca,"$57,000",Declined,10-Aug-2026,2026-08-14 10:50,"August 23, 2026"
-REQ-2026-006,tariq.pereira@yahoo.ca,"$52,000",Sent,2026-08-23 22:19,,2026-09-12
-REQ-2026-006,fatima.hassan109@shaw.ca,"$58,500",Declined,21-Aug-2026,2026-08-23 21:08,2026-09-01
-REQ-2026-006,gwen.iyer@shaw.ca,"$58,500",Sent,2026-08-23 10:50,,2026-09-11
-REQ-2026-006,pita.kowalski256@yahoo.ca,"$57,500",Declined,2026-08-16 08:24,2026-08-17 08:24,01/09/2026 00:00
-REQ-2026-007,ibrahim.harper539@shaw.ca,"$60,500",Sent,2026-04-16 08:03,,2026/05/04
-REQ-2026-007,elena.bouchard45@icloud.com,"$52,500",Sent,2026-04-05 08:35,,2026-04-18
-REQ-2026-007,hiroshi.fontaine589@icloud.com,"$55,500",Declined,2026-04-25 15:31,2026-04-28 15:31,2026-05-14
-REQ-2026-007,elena.mckay@yahoo.ca,"$54,500",Sent,23/03/2026 18:44,,2026-04-09
-REQ-2026-007,kiran.eze984@shaw.ca,"$59,000",Declined,04/08/2026,2026-04-09 21:16,2026-04-19
-REQ-2026-007,paolo.johnson536@gmail.com,"$57,500",Declined,2026-04-04 12:52,2026-04-08 12:52,2026-04-23
-REQ-2026-007,aiden.tremblay@shaw.ca,"$59,500",Declined,"April 03, 2026",2026-04-06 21:15,04/22/2026
-REQ-2026-007,nadia.tremblay@icloud.com,"$58,500",Declined,2026-04-19 22:09,2026-04-23 22:09,2026-04-30
-REQ-2026-007,joy.hassan@hotmail.com,"$60,000",Declined,2026-04-02 08:24,05-Apr-2026,2026/04/20
-REQ-2026-007,farah.nguyen@yahoo.ca,"$52,500",Declined,2026-04-27 12:39,2026-05-01 12:39,05/12/2026
-REQ-2026-008,kiran.iyer440@icloud.com,"$66,000",Declined,"July 22, 2026",2026-07-27 21:45,2026-08-09
-REQ-2026-009,wren.cook@outlook.com,"$66,000",Declined,"July 29, 2026",07/31/2026,2026-08-15
-REQ-2026-010,bianca.singh237@icloud.com,"$37,500",Accepted,2026-11-08 17:29,2026-11-12 17:29,2026-11-28
-REQ-2026-010,rahel.desjardins657@gmail.com,"$35,500",Accepted,2026-11-06 16:56,2026-11-11 16:56,2026-11-16
-REQ-2026-010,ivan.sandhu@icloud.com,"$37,000",Declined,10/20/2026,2026-10-24 15:48,2026-11-06
-REQ-2026-010,chidi.mckay119@gmail.com,"$35,000",Declined,2026-11-07 14:54,2026-11-08 14:54,22-Nov-2026
-REQ-2026-011,aiden.usman@hotmail.com,"$48,000",Declined,30/04/2026 15:59,2026-05-05 15:59,2026-05-15
-REQ-2026-011,simran.sandhu511@icloud.com,"$48,000",Declined,2026-05-04 08:50,2026-05-05 08:50,"May 15, 2026"
-REQ-2026-011,mekdes.fontaine947@yahoo.ca,"$48,500",Sent,2026-05-27 17:02,,2026-06-08
-REQ-2026-011,ben.zielinski@icloud.com,"$48,500",Declined,26/04/2026 15:43,2026-04-29 15:43,2026-05-07
-REQ-2026-011,ivan.zhou74@outlook.com,"$51,500",Declined,2026-05-05 17:46,2026-05-09 17:46,2026-05-18
-REQ-2026-011,emeka.kowalski@shaw.ca,"$49,500",Declined,2026-05-08 07:42,2026/05/13,29-May-2026
-REQ-2026-011,lucia.kaur@outlook.com,"$48,500",Declined,2026-06-05 22:52,2026-06-08 22:52,2026-06-22
-REQ-2026-011,joy.zhou326@shaw.ca,"$49,500",Declined,2026-05-25 13:48,2026-05-26 13:48,2026-06-14
-REQ-2026-012,deepa.bouchard185@icloud.com,"$57,500",Accepted,2026-09-10 12:02,2026-09-14 12:02,2026-09-27
-REQ-2026-012,jonah.monias@yahoo.ca,"$50,500",Sent,2026-09-01 16:54,,2026-09-15
-REQ-2026-012,nadia.whitehorse@icloud.com,"$50,500",Declined,2026-08-16 16:47,2026-08-19 16:47,2026/09/01
-REQ-2026-012,pita.nwosu879@gmail.com,"$55,000",Declined,09/07/2026,08/09/2026 20:02,2026-09-20
-REQ-2026-012,kofi.ellis388@outlook.com,"$53,500",Sent,2026-09-06 16:25,,2026-09-18
-REQ-2026-012,sofia.cook@hotmail.com,"$52,500",Sent,2026-09-13 16:21,,2026-09-29
-REQ-2026-012,rosa.abebe@gmail.com,"$51,500",Declined,2026-08-18 18:47,2026-08-20 18:47,2026-09-07
-REQ-2026-012,jonah.umeh@gmail.com,"$57,500",Declined,2026-08-19 07:36,2026-08-22 07:36,"August 31, 2026"
-REQ-2026-013,deepa.tesfaye406@hotmail.com,"$51,000",Accepted,2026-12-18 08:25,23/12/2026 08:25,2027-01-08
-REQ-2026-013,nadia.wong671@hotmail.com,"$50,500",Declined,2026-12-28 13:41,2026-12-30 13:41,2027-01-14
-REQ-2026-013,quinn.mensah912@hotmail.com,"$53,500",Sent,2026-12-29 21:44,,2027-01-14
-REQ-2026-013,winona.rossi@icloud.com,"$56,500",Declined,2026-12-22 14:26,2026-12-25 14:26,"January 07, 2027"
-REQ-2026-014,brendan.yilma485@hotmail.com,"$73,500",Declined,2026-04-08 21:03,2026-04-12 21:03,04/21/2026
-REQ-2026-014,brendan.ghebre832@yahoo.ca,"$72,000",Sent,2026/03/03,,2026-03-21
-REQ-2026-014,paolo.osei@icloud.com,"$70,000",Declined,2026-03-09 14:29,2026-03-11 14:29,2026-03-28
-REQ-2026-014,deepa.haile770@gmail.com,"$75,000",Declined,2026-03-20 21:37,2026-03-22 21:37,2026-04-09
-REQ-2026-014,omar.harper@gmail.com,"$72,500",Declined,2026-03-02 18:23,2026-03-07 18:23,2026-03-14
-REQ-2026-014,yusuf.fitzgerald558@yahoo.ca,"$74,000",Declined,12/04/2026 18:19,2026-04-17 18:19,2026-04-27
-REQ-2026-014,victor.wong588@gmail.com,"$73,000",Declined,2026-02-27 17:48,01/03/2026 17:48,2026-03-12
-REQ-2026-014,paolo.mensah@yahoo.ca,"$80,000",Declined,2026-03-14 12:17,2026-03-18 12:17,2026-03-25
-REQ-2026-014,carlos.campbell65@outlook.com,"$76,500",Sent,03/11/2026,,2026-03-24
-REQ-2026-014,rahel.okafor707@gmail.com,"$73,000",Declined,30-Mar-2026,03/31/2026,2026-04-11
-REQ-2026-014,uma.ahmed@yahoo.ca,"$71,500",Declined,2026-03-23 11:12,2026-03-26 11:12,2026-04-09
-REQ-2026-014,owen.bouchard77@icloud.com,"$71,000",Declined,2026-04-01 14:35,2026-04-03 14:35,2026-04-21
-REQ-2026-015,gwen.zielinski71@yahoo.ca,"$80,500",Accepted,2026-10-10 12:12,2026-10-11 12:12,2026-10-24
-REQ-2026-015,rahel.tremblay55@yahoo.ca,"$81,000",Declined,2026-09-27 16:10,2026-09-30 16:10,2026-10-12
-REQ-2026-015,noah.nwosu554@shaw.ca,"$81,000",Declined,2026-10-04 12:29,06/10/2026 12:29,2026-10-25
-REQ-2026-015,jasmine.usman@gmail.com,"$79,500",Declined,2026-10-12 09:53,15/10/2026 09:53,2026-10-31
-REQ-2026-015,fiona.quintal171@shaw.ca,"$74,500",Sent,2026-10-13 17:40,,2026-10-24
-REQ-2026-015,jasmine.nguyen@gmail.com,"$76,500",Declined,2026-10-09 07:49,2026-10-12 07:49,2026-10-28
-REQ-2026-015,omar.delorme301@shaw.ca,"$73,000",Declined,2026-09-22 20:05,26/09/2026 20:05,2026-10-09
-REQ-2026-015,chidi.tesfaye942@gmail.com,"$78,500",Declined,2026-10-13 11:28,2026-10-18 11:28,2026-10-24
-REQ-2026-015,emeka.kowalski@shaw.ca,"$77,500",Declined,2026-09-26 21:51,2026-09-29 21:51,09/10/2026 00:00
-REQ-2026-017,dakota.ramirez96@hotmail.com,"$67,000",Sent,2026-05-15 22:29,,2026-06-02
-REQ-2026-017,nolan.yang739@shaw.ca,"$68,000",Declined,2026-04-15 16:21,2026-04-17 16:21,2026-05-01
-REQ-2026-017,farah.zielinski154@outlook.com,"$65,000",Declined,2026-05-07 17:57,2026-05-09 17:57,2026-05-24
-REQ-2026-017,yara.rossi33@gmail.com,"$76,500",Declined,2026-05-21 12:29,2026-05-22 12:29,01/06/2026 00:00
-REQ-2026-017,ophelia.bouchard343@icloud.com,"$74,000",Sent,2026-04-25 09:07,,2026-05-11
-REQ-2026-017,elena.kowalski3@shaw.ca,"$76,500",Sent,2026-04-30 22:20,,05/16/2026
-REQ-2026-017,amara.wong@outlook.com,"$77,500",Sent,2026-05-16 17:42,,2026-06-04
-REQ-2026-017,fiona.cook434@shaw.ca,"$74,500",Declined,2026-05-06 07:28,2026-05-11 07:28,2026-05-23
-REQ-2026-017,xavier.spence83@icloud.com,"$68,500",Declined,29-Apr-2026,2026-05-02 20:34,2026-05-19
-REQ-2026-017,ethan.gill@hotmail.com,"$77,500",Declined,2026-04-15 08:37,2026-04-20 08:37,2026-05-04
-REQ-2026-017,noah.whitehorse672@outlook.com,"$77,000",Declined,2026-04-21 22:22,2026-04-26 22:22,2026-05-12
-REQ-2026-017,yohannes.pereira@gmail.com,"$72,000",Declined,2026-05-15 09:28,18/05/2026 09:28,2026-05-29
-REQ-2026-018,paolo.flett987@shaw.ca,"$61,000",Accepted,2026-04-13 16:10,"April 17, 2026",2026/05/03
-REQ-2026-018,mohammed.spence275@gmail.com,"$58,000",Declined,2026-03-29 17:56,2026-04-02 17:56,2026-04-12
-REQ-2026-018,ibrahim.hassan421@hotmail.com,"$63,500",Declined,2026-05-02 07:37,2026-05-03 07:37,2026-05-20
-REQ-2026-018,farah.kowalski572@hotmail.com,"$56,000",Declined,2026-04-30 13:38,2026-05-02 13:38,2026-05-17
-REQ-2026-018,aiden.spence@icloud.com,"$58,000",Declined,2026-04-09 07:09,2026-04-13 07:09,2026-04-26
-REQ-2026-018,fiona.ellis648@gmail.com,"$63,500",Declined,2026-04-03 09:11,2026-04-07 09:11,"April 21, 2026"
-REQ-2026-018,hiroshi.villeneuve132@icloud.com,"$62,500",Declined,2026-03-31 18:52,2026-04-03 18:52,2026-04-16
-REQ-2026-018,nadia.flett853@shaw.ca,"$62,000",Declined,30-Mar-2026,2026-04-03 10:37,2026-04-10
-REQ-2026-019,gwen.zhou937@gmail.com,"$63,000",Sent,2026-09-02 14:24,,2026-09-16
-REQ-2026-020,deepa.nwosu@shaw.ca,"$46,000",Accepted,2026-09-04 18:32,2026-09-05 18:32,2026-09-14
-REQ-2026-020,jasmine.abebe686@yahoo.ca,"$47,500",Declined,22-Sep-2026,2026-09-25 15:52,2026-10-03
-REQ-2026-020,inés.osei739@yahoo.ca,"$47,000",Sent,2026/10/07,,2026-10-28
-REQ-2026-021,jonah.jensen412@yahoo.ca,"$37,500",Sent,2026-04-23 16:21,,2026-05-05
-REQ-2026-021,noah.umeh387@hotmail.com,"$37,000",Accepted,2026-04-21 11:28,2026-04-25 11:28,2026-05-03
-REQ-2026-021,ivan.monias567@yahoo.ca,"$37,500",Accepted,2026-05-01 19:58,2026-05-04 19:58,2026-05-17
-REQ-2026-021,ben.mensah792@gmail.com,"$36,000",Sent,2026-05-11 08:17,,2026-05-31
-REQ-2026-022,elena.johnson637@yahoo.ca,"$36,500",Accepted,05/21/2026,2026-05-23 12:09,2026-06-04
-REQ-2026-022,leila.ibrahim129@outlook.com,"$39,000",Accepted,2026-05-13 21:07,05/16/2026,2026-06-03
-REQ-2026-022,amara.pereira@outlook.com,"$38,000",Declined,2026/05/27,2026-05-29 11:05,2026-06-13
-REQ-2026-022,priya.quintal125@shaw.ca,"$38,500",Declined,2026-05-16 12:00,05/17/2026,2026-05-26
-REQ-2026-022,khalid.osei@outlook.com,"$37,000",Declined,04/19/2026,2026-04-23 13:22,2026-05-05
+REQ-2026-001,thandiwe.fontaine764@icloud.com,"$47,000",Accepted,2026-10-11 21:31,2026-10-13 21:31,2026-10-28
+REQ-2026-001,deepa.quintal639@hotmail.com,"$47,500",Declined,2026-10-01 19:03,2026/10/04,2026-10-17
+REQ-2026-001,lena.flett673@yahoo.ca,"$47,500",Declined,2026-10-30 08:48,2026-11-01 08:48,2026-11-12
+REQ-2026-002,mekdes.bouchard@outlook.com,"$49,500",Declined,2026-11-01 12:57,2026-11-02 12:57,2026-11-22
+REQ-2026-002,brendan.whitehorse171@yahoo.ca,"$51,000",Declined,"November 24, 2026",2026-11-29 19:49,2026-12-14
+REQ-2026-002,tomas.patel@gmail.com,"$48,000",Declined,11/05/2026,2026-11-08 07:22,2026-11-25
+REQ-2026-002,zara.mckay68@hotmail.com,"$45,000",Declined,2026-11-22 16:53,2026-11-23 16:53,2026-12-04
+REQ-2026-002,inés.fontaine@outlook.com,"$49,000",Declined,2026-11-24 13:13,29-Nov-2026,09/12/2026 00:00
+REQ-2026-002,priya.delorme@outlook.com,"$50,500",Declined,2026-12-03 22:14,2026-12-06 22:14,21-Dec-2026
+REQ-2026-003,kofi.whitehorse410@gmail.com,"$63,000",Accepted,2026-03-21 15:04,2026-03-26 15:04,2026-04-05
+REQ-2026-003,hana.hassan258@yahoo.ca,"$66,000",Sent,2026-03-20 19:10,,01-Apr-2026
+REQ-2026-003,carlos.singh@gmail.com,"$62,500",Accepted,"April 01, 2026",2026-04-04 16:48,2026-04-18
+REQ-2026-003,emeka.villeneuve913@hotmail.com,"$65,500",Declined,2026-03-11 14:11,2026-03-14 14:11,"March 30, 2026"
+REQ-2026-003,uma.ghebre367@outlook.com,"$60,000",Declined,2026-03-14 21:14,"March 19, 2026",2026-04-03
+REQ-2026-003,aaliyah.zielinski@icloud.com,"$74,000",Sent,2026-03-11 15:57,,2026/03/25
+REQ-2026-003,paolo.tremblay@gmail.com,"$69,000",Declined,2026-02-28 17:25,2026-03-03 17:25,15-Mar-2026
+REQ-2026-004,olivia.haile227@yahoo.ca,"$66,000",Accepted,2026-04-19 21:41,2026-04-22 21:41,2026-05-07
+REQ-2026-004,ethan.rossi260@icloud.com,"$62,500",Accepted,2026-04-02 21:18,2026-04-03 21:18,2026-04-18
+REQ-2026-004,isabel.eze@gmail.com,"$65,500",Declined,2026-03-17 21:38,2026-03-21 21:38,2026-03-29
+REQ-2026-004,chloe.okafor321@outlook.com,"$70,000",Sent,2026-04-06 21:43,,2026-04-27
+REQ-2026-004,chidi.osei540@gmail.com,"$74,500",Declined,2026-04-06 10:46,2026-04-09 10:46,2026-04-16
+REQ-2026-004,simran.nwosu@hotmail.com,"$63,500",Declined,04/03/2026,2026-04-06 11:51,2026-04-17
+REQ-2026-005,olivia.lambert580@gmail.com,"$41,500",Sent,09/12/2026,,2026-09-24
+REQ-2026-005,esi.whitehorse@hotmail.com,"$41,000",Declined,"September 18, 2026",09/20/2026,2026-10-05
+REQ-2026-005,amara.patel@hotmail.com,"$40,500",Declined,09/05/2026,2026-09-06 19:33,2026-09-26
+REQ-2026-005,ibrahim.lavallee522@yahoo.ca,"$38,500",Sent,2026/10/02,,10/19/2026
+REQ-2026-005,lucia.yilma@hotmail.com,"$38,500",Sent,2026-10-04 11:14,,2026-10-15
+REQ-2026-005,wei.sandhu278@yahoo.ca,"$40,500",Declined,04-Sep-2026,"September 09, 2026",2026-09-18
+REQ-2026-005,xavier.harper@outlook.com,"$41,000",Declined,2026-10-05 17:04,2026-10-09 17:04,2026-10-19
+REQ-2026-005,fiona.ramirez@shaw.ca,"$41,500",Declined,2026-09-05 08:56,2026-09-07 08:56,2026-09-20
+REQ-2026-005,abel.abebe899@yahoo.ca,"$37,500",Sent,2026-08-28 18:18,,09/09/2026
+REQ-2026-006,aiden.ghebre@icloud.com,"$37,000",Declined,2026-08-21 17:05,2026-08-24 17:05,2026-09-02
+REQ-2026-006,kiran.abebe461@shaw.ca,"$37,500",Accepted,2026-08-29 19:32,"September 03, 2026",2026-09-10
+REQ-2026-006,joy.hassan@hotmail.com,"$37,000",Declined,20-Aug-2026,24-Aug-2026,2026-09-07
+REQ-2026-006,grace.umeh281@icloud.com,"$37,000",Declined,"August 16, 2026",20-Aug-2026,2026-09-03
+REQ-2026-006,farah.nguyen@yahoo.ca,"$36,500",Accepted,12/09/2026 12:39,2026-09-13 12:39,2026-09-30
+REQ-2026-006,deepa.harper221@gmail.com,"$37,500",Accepted,2026-08-26 19:11,2026-08-31 19:11,2026-09-05
+REQ-2026-006,thandiwe.hassan411@shaw.ca,"$36,000",Accepted,2026-09-14 19:47,2026-09-15 19:47,2026-10-04
+REQ-2026-007,valentina.bouchard@hotmail.com,"$38,500",Declined,08/04/2026 17:23,2026-04-13 17:23,2026-04-24
+REQ-2026-007,wren.cook@outlook.com,"$37,500",Declined,2026-04-18 18:18,"April 23, 2026",2026-05-05
+REQ-2026-007,khalid.haile516@outlook.com,"$35,000",Declined,2026-05-04 21:13,2026-05-09 21:13,2026-05-17
+REQ-2026-009,fatima.chen@shaw.ca,"$49,000",Declined,2026-07-23 19:01,28-Jul-2026,2026-08-08
+REQ-2026-011,elena.kowalski479@yahoo.ca,"$62,000",Declined,2026-06-04 17:32,2026-06-06 17:32,2026-06-18
+REQ-2026-011,inés.nguyen@yahoo.ca,"$63,500",Declined,2026-05-14 22:37,2026-05-17 22:37,2026-06-01
+REQ-2026-011,brendan.campbell912@hotmail.com,"$66,000",Declined,05/13/2026,2026-05-15 16:46,2026-05-26
+REQ-2026-011,sami.mensah855@outlook.com,"$60,000",Sent,2026-04-25 12:41,,2026/05/16
+REQ-2026-011,abel.beardy329@gmail.com,"$60,500",Declined,2026-05-27 18:50,2026-05-31 18:50,2026-06-11
+REQ-2026-011,uma.mckay192@icloud.com,"$59,500",Declined,02/05/2026 12:23,2026/05/07,2026-05-13
+REQ-2026-011,joy.yilma197@hotmail.com,"$62,500",Declined,2026-05-22 09:35,2026-05-24 09:35,2026-06-12
+REQ-2026-011,sami.ibrahim118@shaw.ca,"$63,500",Declined,2026-06-12 19:00,2026-06-16 19:00,2026-07-01
+REQ-2026-011,omar.ellis796@hotmail.com,"$59,000",Sent,2026-05-26 20:56,,"June 05, 2026"
+REQ-2026-011,fatima.gill@hotmail.com,"$62,500",Declined,2026-06-07 19:06,2026-06-12 19:06,2026-06-18
+REQ-2026-011,sofia.cook@hotmail.com,"$66,500",Sent,2026-05-27 16:21,,2026-06-12
+REQ-2026-011,rosa.abebe@gmail.com,"$59,500",Declined,2026-05-01 18:47,2026-05-03 18:47,2026-05-21
+REQ-2026-012,jonah.umeh@gmail.com,"$57,500",Accepted,2026-08-20 07:36,2026-08-24 07:36,2026-09-10
+REQ-2026-012,kiran.lambert481@icloud.com,"$57,500",Declined,2026-09-04 17:11,2026-09-08 17:11,2026-09-24
+REQ-2026-012,aaliyah.cook@outlook.com,"$52,500",Sent,27-Aug-2026,,2026-09-06
+REQ-2026-012,brendan.yilma485@hotmail.com,"$53,500",Declined,2026-09-25 21:03,2026-09-29 21:03,10/08/2026
+REQ-2026-012,brendan.ghebre832@yahoo.ca,"$52,000",Sent,2026/08/20,,2026-09-07
+REQ-2026-013,jasmine.eze@yahoo.ca,"$56,500",Accepted,2026-12-26 18:26,2026-12-29 18:26,2027-01-11
+REQ-2026-013,jonah.singh742@shaw.ca,"$53,000",Declined,2026-12-19 13:13,2026-12-20 13:13,2027-01-02
+REQ-2026-013,brendan.hassan@gmail.com,"$56,000",Sent,2026-12-22 17:48,,2027-01-01
+REQ-2026-014,hana.bergeron@shaw.ca,"$73,500",Sent,2026-04-14 16:54,,2026-05-05
+REQ-2026-014,owen.lambert@yahoo.ca,"$81,500",Declined,2026-04-07 17:54,2026-04-09 17:54,2026-04-17
+REQ-2026-014,fatima.chen@yahoo.ca,"$75,500",Sent,2026-03-22 19:51,,2026-04-12
+REQ-2026-014,jonah.eze@yahoo.ca,"$80,500",Declined,2026-03-13 11:02,2026-03-18 11:02,2026-03-25
+REQ-2026-014,gurpreet.johnson@outlook.com,"$79,500",Declined,2026-04-07 17:37,2026-04-08 17:37,"April 24, 2026"
+REQ-2026-014,jasmine.nguyen@gmail.com,"$76,500",Declined,2026-03-22 07:49,2026-03-25 07:49,2026-04-10
+REQ-2026-015,rania.yang@gmail.com,"$78,000",Sent,2026-09-23 20:05,,2026-10-08
+REQ-2026-015,elena.fontaine707@outlook.com,"$77,500",Declined,2026-09-28 21:51,2026-10-01 21:51,11/10/2026 00:00
+REQ-2026-016,danielle.nguyen@gmail.com,"$56,000",Accepted,2026-11-13 20:24,2026-11-18 20:24,2026-11-24
+REQ-2026-016,ophelia.yilma@gmail.com,"$52,000",Declined,2026-12-13 09:30,2026-12-15 09:30,2026-12-26
+REQ-2026-016,rania.beardy630@shaw.ca,"$54,500",Sent,2026-11-25 21:46,,2026-12-15
+REQ-2026-016,mohammed.rossi578@gmail.com,"$55,000",Declined,2026-11-17 09:55,2026-11-21 09:55,2026-11-27
+REQ-2026-016,isabel.ibrahim@yahoo.ca,"$57,500",Declined,09-Dec-2026,2026-12-12 08:30,2026-12-20
+REQ-2026-017,fiona.nguyen547@shaw.ca,"$75,500",Sent,"May 15, 2026",,2026-06-05
+REQ-2026-018,yusuf.desjardins@gmail.com,"$63,000",Accepted,"April 14, 2026",18/04/2026 12:42,2026-04-27
+REQ-2026-020,wei.haile516@yahoo.ca,"$48,000",Accepted,2026-09-21 19:02,2026-09-26 19:02,2026-10-09
+REQ-2026-020,farah.kowalski572@hotmail.com,"$45,500",Declined,2026-10-14 13:38,2026-10-16 13:38,2026-10-31
+REQ-2026-020,aiden.spence@icloud.com,"$46,500",Declined,2026-09-23 07:09,2026-09-27 07:09,2026-10-10
+REQ-2026-021,esi.ahmed362@shaw.ca,"$40,500",Accepted,2026-04-24 09:09,2026-04-26 09:09,2026-05-06
+REQ-2026-021,gwen.zhou937@gmail.com,"$41,500",Sent,2026-05-19 14:24,,2026-06-02
+REQ-2026-021,yohannes.johnson146@yahoo.ca,"$41,000",Declined,2026-05-12 08:49,2026-05-15 08:49,2026-06-02
+REQ-2026-021,winona.desjardins@gmail.com,"$42,000",Sent,2026-04-20 09:03,,2026-05-05
+REQ-2026-022,rahel.ghebre382@shaw.ca,"$39,000",Accepted,2026-05-17 11:10,05/22/2026,2026-05-31
+REQ-2026-022,helen.whitehorse878@outlook.com,"$38,000",Declined,2026-05-19 22:51,2026-05-21 22:51,2026-06-04
+REQ-2026-022,uma.tremblay795@hotmail.com,"$40,000",Sent,2026-05-17 11:17,,2026-05-31
+REQ-2026-023,winona.patel@icloud.com,"$53,500",Accepted,2026-06-10 19:34,2026-06-13 19:34,2026/06/24
+REQ-2026-023,kateri.nguyen@yahoo.ca,"$51,000",Sent,2026-06-27 08:36,,2026-07-07
+REQ-2026-023,valentina.chen424@gmail.com,"$55,000",Sent,2026-06-23 07:29,,2026-07-07
+REQ-2026-023,nolan.umeh@yahoo.ca,"$54,500",Sent,2026-07-09 12:58,,2026-07-25
+REQ-2026-023,ursula.umeh@icloud.com,"$55,000",Declined,2026-06-13 18:59,15/06/2026 18:59,2026-06-30
+REQ-2026-023,hana.nguyen509@shaw.ca,"$54,000",Declined,2026-07-09 12:49,2026-07-12 12:49,2026-07-30
+REQ-2026-023,simran.mckay808@yahoo.ca,"$52,000",Declined,2026-07-06 21:53,09-Jul-2026,2026-07-21
+REQ-2026-024,wren.ghebre@outlook.com,"$67,000",Accepted,12/04/2026,2026-12-07 18:44,2026-12-25
+REQ-2026-024,owen.yang366@outlook.com,"$61,500",Declined,2026-11-30 17:52,2026-12-04 17:52,2026-12-21
+REQ-2026-024,wei.yilma165@hotmail.com,"$62,000",Sent,2026-12-02 11:03,,2026-12-15
+REQ-2026-024,ivan.bouchard720@icloud.com,"$64,500",Declined,2026-11-07 14:20,10/11/2026 14:20,2026-11-17
+REQ-2026-024,ethan.kaur381@shaw.ca,"$61,500",Sent,2026-12-02 08:54,,2026-12-21
+REQ-2026-025,nolan.yilma11@yahoo.ca,"$68,500",Accepted,2026-07-09 16:41,2026-07-11 16:41,2026-07-19
+REQ-2026-025,gurpreet.bergeron@outlook.com,"$68,500",Declined,2026-07-10 15:12,2026/07/11,2026-07-26
+REQ-2026-025,ursula.nguyen337@yahoo.ca,"$60,000",Declined,2026-06-17 18:16,2026-06-22 18:16,2026-07-07
+REQ-2026-025,amara.gill@gmail.com,"$69,000",Declined,2026-06-19 11:06,2026-06-24 11:06,2026-07-07
+REQ-2026-025,jamal.flett559@gmail.com,"$60,000",Declined,2026-06-25 19:24,27/06/2026 19:24,2026/07/09
+REQ-2026-025,dawit.mckay@shaw.ca,"$65,500",Declined,2026-06-26 13:08,2026-06-27 13:08,2026-07-13
+REQ-2026-025,emeka.kaur383@icloud.com,"$69,500",Declined,2026-07-26 15:24,07/31/2026,08/09/2026
